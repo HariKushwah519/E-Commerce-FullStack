@@ -1,0 +1,52 @@
+.edit-product-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 2rem;
+  background: #f7f7f7;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.edit-product-container h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  border: 1px solid black;
+  border-radius: 5px;
+  background-color: rgba(128, 128, 128, 0.237);
+}
+
+.edit-product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.edit-product-form label {
+  font-weight: bold;
+}
+
+.edit-product-form input,
+.edit-product-form textarea {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.edit-product-form .error {
+  color: red;
+  font-size: 0.9rem;
+}
+
+.save-btn {
+  padding: 0.7rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background-color: #0056b3;
+}

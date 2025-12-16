@@ -1,0 +1,89 @@
+/* Container Styling */
+.add-product-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px 25px;
+  background-color: #ffffff;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+.add-product-container h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  border: 1px solid black;
+  border-radius: 5px;
+  background-color: rgba(128, 128, 128, 0.237);
+}
+
+/* Form Styling */
+.add-product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Input Fields */
+.add-product-form input[type="text"],
+.add-product-form input[type="number"],
+.add-product-form textarea,
+.add-product-form select {
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+}
+
+.add-product-form input:focus,
+.add-product-form textarea:focus,
+.add-product-form select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Textarea Styling */
+.add-product-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Checkbox Styling */
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  color: #333;
+}
+
+/* Button Styling */
+.add-product-form button[type="submit"] {
+  padding: 12px;
+  background-color: #28a745;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-product-form button[type="submit"]:hover {
+  background-color: #218838;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .add-product-container {
+    padding: 20px 15px;
+  }
+
+  .add-product-form {
+    gap: 14px;
+  }
+}
